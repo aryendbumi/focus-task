@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "to-do",
-    "slug": "to-do",
+    "name": "Focus Task",
+    "slug": "focus-task",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/focus-task-icon.jpg",
     "scheme": "todo",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -38,7 +38,8 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true,

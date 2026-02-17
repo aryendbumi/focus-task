@@ -1,53 +1,31 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
-import { Platform } from 'react-native';
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
-
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    background: '#FFFCF0', // Flexoki Paper
+    surface: '#F2F0E5', // Flexoki Paper Aged (slightly darker for inputs)
+    text: '#100F0F', // Flexoki Ink Black
+    textSecondary: '#6F6E69', // Flexoki Ink Faded
+    textTertiary: '#B7B5AC', // Flexoki Base 300
+    accent: '#AF3029', // Flexoki Red
+    success: '#66800B', // Flexoki Green
+    border: '#E6E4D9', // Flexoki Base 200 (Ruled lines)
+    shadow: 'rgba(16, 15, 15, 0.05)',
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    background: '#1C1B1A', // Leather Desk (Flexoki Black)
+    surface: '#282726', // Flexoki Base 800
+    text: '#CECDC3', // Flexoki Base 200
+    textSecondary: '#878580', // Flexoki Base 500
+    textTertiary: '#575653', // Flexoki Base 700
+    accent: '#D14D41', // Flexoki Red Bright
+    success: '#879A39', // Flexoki Green Bright
+    border: '#343331', // Flexoki Base 850
+    shadow: 'rgba(0, 0, 0, 0.5)',
   },
 };
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+export const Fonts = {
+  serif: 'Caveat_700Bold', // Handwriting style for main text
+  sans: 'Caveat_400Regular',
+  body: 'Caveat_700Bold', // Bold for better readability as "ink"
+  heading: 'Caveat_700Bold',
+};
